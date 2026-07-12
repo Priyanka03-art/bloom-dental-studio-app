@@ -18,9 +18,7 @@ export default function PatientSearch({
         className="w-full rounded-xl border border-gray-300 px-4 py-3 outline-none focus:ring-2 focus:ring-[#2F4EA2]"
       />
 
-      <button className="bg-[#2F4EA2] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#1E3575] transition">
-        + Add Patient
-      </button>
+      
 
     </div>
   );
